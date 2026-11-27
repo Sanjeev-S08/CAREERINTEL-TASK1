@@ -1,0 +1,3 @@
+Prepared source and repeatable test instructions for all three technologies.
+NetworkX can be run locally after pip install. PostgreSQL and Neo4j require Docker services and their scripts to be run.
+No live database timings are claimed until the user executes those tests.

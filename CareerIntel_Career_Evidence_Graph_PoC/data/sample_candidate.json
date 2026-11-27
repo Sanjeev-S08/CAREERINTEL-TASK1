@@ -1,0 +1,89 @@
+{
+  "candidate": {
+    "candidate_id": "CAND-001",
+    "name": "Alex Morgan"
+  },
+  "items": [
+    {
+      "item_id": "SKILL-PY",
+      "item_type": "SKILL",
+      "title": "Python",
+      "proficiency": "BEGINNER"
+    },
+    {
+      "item_id": "SKILL-SQL",
+      "item_type": "SKILL",
+      "title": "SQL",
+      "proficiency": "BEGINNER"
+    },
+    {
+      "item_id": "EXP-001",
+      "item_type": "EXPERIENCE",
+      "title": "Data Intern",
+      "organization": "Example Analytics"
+    },
+    {
+      "item_id": "PROJ-001",
+      "item_type": "PROJECT",
+      "title": "Career Evidence Graph PoC"
+    },
+    {
+      "item_id": "ACH-001",
+      "item_type": "ACHIEVEMENT",
+      "title": "Completed graph modelling milestone"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-PY",
+      "item_id": "SKILL-PY",
+      "claim_type": "SKILL",
+      "claim_key": "python",
+      "claim_value": "Beginner",
+      "status": "APPROVED",
+      "source_type": "USER_INPUT",
+      "source_reference": "sample-interview-001"
+    },
+    {
+      "claim_id": "CLM-SQL",
+      "item_id": "SKILL-SQL",
+      "claim_type": "SKILL",
+      "claim_key": "sql",
+      "claim_value": "Beginner",
+      "status": "PENDING",
+      "source_type": "RESUME",
+      "source_reference": "sample-resume-v1.pdf"
+    },
+    {
+      "claim_id": "CLM-EXP",
+      "item_id": "EXP-001",
+      "claim_type": "EXPERIENCE",
+      "claim_key": "data intern at example analytics",
+      "claim_value": "Data Intern at Example Analytics",
+      "status": "APPROVED",
+      "source_type": "USER_INPUT",
+      "source_reference": "sample-profile-entry"
+    },
+    {
+      "claim_id": "CLM-PROJ",
+      "item_id": "PROJ-001",
+      "claim_type": "PROJECT",
+      "claim_key": "career evidence graph poc",
+      "claim_value": "Career Evidence Graph PoC",
+      "status": "APPROVED",
+      "source_type": "PROJECT_NOTE",
+      "source_reference": "sample-project-note"
+    },
+    {
+      "claim_id": "CLM-ACH",
+      "item_id": "ACH-001",
+      "claim_type": "ACHIEVEMENT",
+      "claim_key": "completed graph modelling milestone",
+      "claim_value": "Completed graph modelling milestone",
+      "status": "PENDING",
+      "source_type": "USER_INPUT",
+      "source_reference": "sample-profile-entry"
+    }
+  ],
+  "note": "Fictional demonstration data only. APPROVED means user-approved, not independently verified."
+}

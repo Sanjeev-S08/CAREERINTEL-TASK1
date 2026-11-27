@@ -1,0 +1,22 @@
+{
+  "technology": "NetworkX",
+  "candidate_id": "BENCH-001",
+  "initial_claim_count": 5,
+  "final_claim_count": 5,
+  "python_claim": {
+    "node_type": "CLAIM",
+    "claim_id": "BENCH-CLM-PY",
+    "claim_type": "SKILL",
+    "claim_key": "python",
+    "claim_value": "Intermediate",
+    "status": "PENDING",
+    "version": 2
+  },
+  "duplicate_inserted": false,
+  "operations": {
+    "retrieve_median_ms": 0.0006,
+    "update_median_ms": 0.0006,
+    "duplicate_check_median_ms": 0.0013
+  },
+  "persistence": "In-memory only"
+}

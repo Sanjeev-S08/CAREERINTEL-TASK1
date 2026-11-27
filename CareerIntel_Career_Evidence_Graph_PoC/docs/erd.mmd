@@ -1,0 +1,9 @@
+erDiagram
+ CANDIDATE ||--o{ CAREER_CLAIM : owns
+ CAREER_CLAIM }o--|| CAREER_ITEM : describes
+ CAREER_CLAIM ||--o{ CLAIM_EVIDENCE : supported_by
+ EVIDENCE_SOURCE ||--o{ CLAIM_EVIDENCE : referenced_by
+ CAREER_CLAIM ||--o{ CLAIM_APPROVAL : has_decisions
+ CAREER_CLAIM ||--o{ CLAIM_VERSION : has_revisions
+ CAREER_ITEM ||--o{ ITEM_SKILL : uses
+ SKILL ||--o{ ITEM_SKILL : appears_in

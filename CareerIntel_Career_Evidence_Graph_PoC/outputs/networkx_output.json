@@ -1,0 +1,11 @@
+{
+  "technology": "NetworkX",
+  "nodes": 15,
+  "edges": 17,
+  "claim_count": 5,
+  "python_claim_count": 1,
+  "updated_python_value": "Intermediate",
+  "python_version": 2,
+  "python_status": "PENDING",
+  "persistence": "in-memory only; export required"
+}

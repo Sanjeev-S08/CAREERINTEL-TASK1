@@ -1,0 +1,43 @@
+{
+  "technology": "Neo4j",
+  "claim_count": 5,
+  "python_claim_node_count": 1,
+  "python_version_count": 1,
+  "claims": [
+    {
+      "claim_id": "CLM-ACH",
+      "claim_value": "Completed graph modelling milestone",
+      "status": "PENDING",
+      "version": 1,
+      "source": "sample-profile-entry"
+    },
+    {
+      "claim_id": "CLM-EXP",
+      "claim_value": "Data Intern at Example Analytics",
+      "status": "APPROVED",
+      "version": 1,
+      "source": "sample-profile-entry"
+    },
+    {
+      "claim_id": "CLM-PROJ",
+      "claim_value": "Career Evidence Graph PoC",
+      "status": "APPROVED",
+      "version": 1,
+      "source": "sample-project-note"
+    },
+    {
+      "claim_id": "CLM-PY",
+      "claim_value": "Intermediate",
+      "status": "PENDING",
+      "version": 2,
+      "source": "sample-interview-001"
+    },
+    {
+      "claim_id": "CLM-SQL",
+      "claim_value": "Beginner",
+      "status": "PENDING",
+      "version": 1,
+      "source": "sample-resume-v1.pdf"
+    }
+  ]
+}

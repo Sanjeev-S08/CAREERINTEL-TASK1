@@ -1,0 +1,20 @@
+{
+  "technology": "Neo4j",
+  "candidate_id": "BENCH-001",
+  "initial_claim_count": 5,
+  "final_claim_count": 5,
+  "python_claim": {
+    "claim_id": "BENCH-CLM-PY",
+    "claim_value": "Intermediate",
+    "status": "PENDING",
+    "version": 2
+  },
+  "python_version_history_count": 1,
+  "duplicate_inserted": false,
+  "operations": {
+    "retrieve_median_ms": 1.9653,
+    "update_median_ms": 2.0146,
+    "duplicate_check_median_ms": 2.2075
+  },
+  "persistence": "Persistent graph database storage"
+}

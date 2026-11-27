@@ -1,0 +1,12 @@
+{
+  "technology": "PostgreSQL",
+  "claim_count": 5,
+  "duplicate_resolves_to": "CLM-PY",
+  "duplicate_created": false,
+  "updated_python_claim": [
+    "CLM-PY",
+    "Intermediate",
+    "PENDING",
+    3
+  ]
+}

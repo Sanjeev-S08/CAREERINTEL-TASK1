@@ -1,0 +1,10 @@
+{
+  "dataset": "BENCH-001",
+  "claim_count": 5,
+  "technologies": [
+    "PostgreSQL",
+    "Neo4j",
+    "NetworkX"
+  ],
+  "status": "INITIALIZED"
+}

@@ -1,0 +1,43 @@
+{
+  "candidate": {
+    "candidate_id": "BENCH-001",
+    "name": "Benchmark Candidate"
+  },
+  "claims": [
+    {
+      "claim_id": "BENCH-CLM-PY",
+      "claim_type": "SKILL",
+      "claim_key": "python",
+      "claim_value": "Beginner",
+      "status": "APPROVED"
+    },
+    {
+      "claim_id": "BENCH-CLM-SQL",
+      "claim_type": "SKILL",
+      "claim_key": "sql",
+      "claim_value": "Beginner",
+      "status": "PENDING"
+    },
+    {
+      "claim_id": "BENCH-CLM-EXP",
+      "claim_type": "EXPERIENCE",
+      "claim_key": "data-intern",
+      "claim_value": "Data Intern",
+      "status": "APPROVED"
+    },
+    {
+      "claim_id": "BENCH-CLM-PROJ",
+      "claim_type": "PROJECT",
+      "claim_key": "career-evidence-graph",
+      "claim_value": "Career Evidence Graph",
+      "status": "APPROVED"
+    },
+    {
+      "claim_id": "BENCH-CLM-ACH",
+      "claim_type": "ACHIEVEMENT",
+      "claim_key": "graph-modelling",
+      "claim_value": "Completed graph modelling",
+      "status": "PENDING"
+    }
+  ]
+}

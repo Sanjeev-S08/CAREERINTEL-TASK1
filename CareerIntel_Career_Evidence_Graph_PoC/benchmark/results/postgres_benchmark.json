@@ -1,0 +1,19 @@
+{
+  "technology": "PostgreSQL",
+  "candidate_id": "BENCH-001",
+  "initial_claim_count": 5,
+  "final_claim_count": 5,
+  "python_claim": [
+    "BENCH-CLM-PY",
+    "Intermediate",
+    "PENDING",
+    2
+  ],
+  "duplicate_inserted": false,
+  "operations": {
+    "retrieve_median_ms": 6.1318,
+    "update_median_ms": 6.2415,
+    "duplicate_check_median_ms": 5.2233
+  },
+  "persistence": "Persistent database storage"
+}
